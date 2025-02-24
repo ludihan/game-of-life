@@ -1,5 +1,5 @@
 # game-of-life
-Conway's Game of Life
+Graphical implementation of Conway's Game of Life made with [Ebitengine](https://ebitengine.org/) and [Go](https://go.dev/).
 
 ## Controls
 |Controls|Description|
@@ -14,8 +14,8 @@ Conway's Game of Life
 |Mouse click|Kill or revive a cell|
 
 ## How to build
-1. Install [Go](https://go.dev/)
-2. Check the [installation guide](https://ebitengine.org/en/documents/install.html) for Ebitengine
+1. Install [Go](https://go.dev/dl/).
+2. Check the [installation guide](https://ebitengine.org/en/documents/install.html) for Ebitengine and ensure all dependencies are installed.
 3. Run this command inside the root folder:
 ```sh
 go run .
