@@ -1,5 +1,5 @@
 # game-of-life
-Graphical implementation of Conway's Game of Life made with [Ebitengine](https://ebitengine.org/) and [Go](https://go.dev/).
+Graphical implementation of [Conway's Game of Life](https://wikipedia.org/wiki/Conway's_Game_of_Life) made with [Ebitengine](https://ebitengine.org/) and [Go](https://go.dev/).
 
 ## Controls
 |Controls|Description|
